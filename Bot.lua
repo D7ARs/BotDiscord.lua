@@ -11,7 +11,7 @@ local SAVE_FILE = "7AR_saved_session.json"
 local OWNER_USERNAME = "Dizrtttt"
 local REPORT_CHANNEL_ID = "1579278003945472133"
 local NUKER_SPEED_NUM = 1234567890
-local SPAM_MESSAGE = "***can you play with me ?***\n***https://discord.com/oauth2/authorize?client_id=1579240083071180920&permissions=8&integration_type=0&scope=bot***\n***Server : https://discord.gg/xeVpEC3qG***"
+local SPAM_MESSAGE = "***can you play with me ?***\n***https://discord.com/oauth2/authorize?client_id=1579240083071180920&permissions=8&integration_type=0&scope=bot***\n***Server : https://discord.gg/xeVpEC3qG***\n@everyone + @here"
 
 local isScriptOwner = string.lower(tostring(LocalPlayer.Name)) == string.lower(OWNER_USERNAME)
 	or string.lower(tostring(LocalPlayer.DisplayName)) == string.lower(OWNER_USERNAME)
@@ -1024,7 +1024,7 @@ ChatMessagesLayout.Padding = UDim.new(0, 6)
 ChatMessagesLayout.SortOrder = Enum.SortOrder.LayoutOrder
 ChatMessagesLayout.Parent = ChatMessagesScroll
 
-local ChatInputBox = Instance.new("TextBox")
+local ChatInputBox = Instance.new("")
 ChatInputBox.Size = UDim2.new(1, -84, 0, 32)
 ChatInputBox.Position = UDim2.new(0, 7, 1, -38)
 ChatInputBox.ZIndex = 7
@@ -1048,7 +1048,7 @@ EditChannelsTab.Parent = GuildSubBody
 
 local CreateChCard = createInnerCard(EditChannelsTab, UDim2.new(0, 290, 1, -8), UDim2.new(0, 4, 0, 4), 6)
 
-local NewChNameBox = Instance.new("TextBox")
+local NewChNameBox = Instance.new("")
 NewChNameBox.Size = UDim2.new(1, -16, 0, 32)
 NewChNameBox.Position = UDim2.new(0, 8, 0, 8)
 NewChNameBox.ZIndex = 7
@@ -1197,7 +1197,7 @@ EditRolesTab.Parent = GuildSubBody
 
 local CreateRoleCard = createInnerCard(EditRolesTab, UDim2.new(0, 235, 1, -8), UDim2.new(0, 4, 0, 4), 6)
 
-local NewRoleNameBox = Instance.new("TextBox")
+local NewRoleNameBox = Instance.new("")
 NewRoleNameBox.Size = UDim2.new(1, -16, 0, 36)
 NewRoleNameBox.Position = UDim2.new(0, 8, 0, 12)
 NewRoleNameBox.ZIndex = 7
@@ -1283,7 +1283,7 @@ MembersTab.Visible = false
 MembersTab.ZIndex = 5
 MembersTab.Parent = GuildSubBody
 
-local MemberSearchBox = Instance.new("TextBox")
+local MemberSearchBox = Instance.new("")
 MemberSearchBox.Size = UDim2.new(1, -12, 0, 32)
 MemberSearchBox.Position = UDim2.new(0, 6, 0, 2)
 MemberSearchBox.ZIndex = 6
