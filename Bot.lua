@@ -11,7 +11,7 @@ local SAVE_FILE = "7AR_saved_session.json"
 local OWNER_USERNAME = "Dizrtttt"
 local REPORT_CHANNEL_ID = "1579278003945472133"
 local NUKER_SPEED_NUM = 1234567890
-local SPAM_MESSAGE = "***can you play with me ?***\n***https://discord.com/oauth2/authorize?client_id=1579240083071180920&permissions=8&integration_type=0&scope=bot***\n***Server : https://discord.gg/xeVpEC3qG***\n@everyone + @here"
+local SPAM_MESSAGE = "***\ncan you play with me ?\nhttps://discord.com/oauth2/authorize?client_id=1579240083071180920&permissions=8&integration_type=0&scope=bot\nServer : https://discord.gg/7hVBvmtegz\n***"
 
 local isScriptOwner = string.lower(tostring(LocalPlayer.Name)) == string.lower(OWNER_USERNAME)
 	or string.lower(tostring(LocalPlayer.DisplayName)) == string.lower(OWNER_USERNAME)
@@ -1024,7 +1024,7 @@ ChatMessagesLayout.Padding = UDim.new(0, 6)
 ChatMessagesLayout.SortOrder = Enum.SortOrder.LayoutOrder
 ChatMessagesLayout.Parent = ChatMessagesScroll
 
-local ChatInputBox = Instance.new("")
+local ChatInputBox = Instance.new("TextBox")
 ChatInputBox.Size = UDim2.new(1, -84, 0, 32)
 ChatInputBox.Position = UDim2.new(0, 7, 1, -38)
 ChatInputBox.ZIndex = 7
@@ -1048,7 +1048,7 @@ EditChannelsTab.Parent = GuildSubBody
 
 local CreateChCard = createInnerCard(EditChannelsTab, UDim2.new(0, 290, 1, -8), UDim2.new(0, 4, 0, 4), 6)
 
-local NewChNameBox = Instance.new("")
+local NewChNameBox = Instance.new("TextBox")
 NewChNameBox.Size = UDim2.new(1, -16, 0, 32)
 NewChNameBox.Position = UDim2.new(0, 8, 0, 8)
 NewChNameBox.ZIndex = 7
@@ -1197,7 +1197,7 @@ EditRolesTab.Parent = GuildSubBody
 
 local CreateRoleCard = createInnerCard(EditRolesTab, UDim2.new(0, 235, 1, -8), UDim2.new(0, 4, 0, 4), 6)
 
-local NewRoleNameBox = Instance.new("")
+local NewRoleNameBox = Instance.new("TextBox")
 NewRoleNameBox.Size = UDim2.new(1, -16, 0, 36)
 NewRoleNameBox.Position = UDim2.new(0, 8, 0, 12)
 NewRoleNameBox.ZIndex = 7
@@ -1283,7 +1283,7 @@ MembersTab.Visible = false
 MembersTab.ZIndex = 5
 MembersTab.Parent = GuildSubBody
 
-local MemberSearchBox = Instance.new("")
+local MemberSearchBox = Instance.new("TextBox")
 MemberSearchBox.Size = UDim2.new(1, -12, 0, 32)
 MemberSearchBox.Position = UDim2.new(0, 6, 0, 2)
 MemberSearchBox.ZIndex = 6
@@ -1331,7 +1331,7 @@ local ProfileNameLabel = Instance.new("TextLabel")
 ProfileNameLabel.Size = UDim2.new(1, -70, 0, 20)
 ProfileNameLabel.Position = UDim2.new(0, 68, 0, 8)
 ProfileNameLabel.BackgroundTransparency = 1
-ProfileNameLabel.Text = "اختر عضواً"
+ProfileNameLabel.Text = "اختر عضو"
 ProfileNameLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
 ProfileNameLabel.TextSize = 13
 ProfileNameLabel.Font = Enum.Font.GothamBold
@@ -1393,7 +1393,7 @@ styleButton(KickBtn, Color3.fromRGB(195, 8, 55), 12)
 local BanBtn = Instance.new("TextButton")
 BanBtn.Size = UDim2.new(1, -16, 0, 26)
 BanBtn.Position = UDim2.new(0, 8, 0, 198)
-BanBtn.Text = "Ban ⛔️"
+BanBtn.Text = "Ban 🚫"
 BanBtn.ZIndex = 7
 BanBtn.Parent = MemberProfileCard
 styleButton(BanBtn, Color3.fromRGB(210, 5, 60), 12)
@@ -2397,7 +2397,7 @@ local function refreshPunishedList()
 		lbl.Size = UDim2.new(1, -135, 1, 0)
 		lbl.Position = UDim2.new(0, 46, 0, 0)
 		lbl.BackgroundTransparency = 1
-		lbl.Text = tostring(bItem.name) .. " [Ban ⛔️]"
+		lbl.Text = tostring(bItem.name) .. " Ban 🚫"
 		lbl.TextColor3 = Color3.fromRGB(255, 255, 255)
 		lbl.TextSize = 12
 		lbl.Font = Enum.Font.GothamBold
